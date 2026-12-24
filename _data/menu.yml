@@ -1,0 +1,6 @@
+# The menu bar, in order.
+- { title: "About", url: "/#about" }
+- { title: "Call for Papers", url: "/call-for-papers/" }
+- { title: "Invited Speakers", url: "/speakers/" }
+- { title: "Organisers", url: "/organisers/" }
+- { title: "Tentative Schedule", url: "/schedule/" }

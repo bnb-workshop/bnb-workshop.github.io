@@ -1,0 +1,41 @@
+# Jekyll output and caches (GitHub Pages builds these from the sources).
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local Ruby dependencies and Bundler settings.
+/.bundle/
+/vendor/
+/Gemfile.lock
+
+# Operating-system and editor files.
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+*.log
+*.tmp
+
+# Local configuration and assistant workspace files.
+.env
+.env.*
+!.env.example
+/.agents/
+/.codex/
+
+# Working copies, design drafts, audit reports, and build intermediates.
+# These currently live outside the repository; ignore them if copied here.
+/branding-proposals/
+/style-files-work/
+/site-review/
+/tmp/
+/output/
+/backups/
+
+# Keep site sources, portraits, SVGs, and assets/downloads/*.zip and *.pdf.

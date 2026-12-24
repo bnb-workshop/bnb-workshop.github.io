@@ -1,0 +1,128 @@
+/* BnB workshop website.
+   The layout is inspired by the UCRL workshop at ICLR 2026: https://ucrl-iclr26.github.io/ */
+
+/* Colours: the first value is for light mode, the second for dark mode. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #161a1b);
+  --ink: light-dark(#000000, #ffffff);     /* Headings, links, rules */
+  --text: light-dark(#3a3a3a, #c9cdcd);    /* Body text */
+  --soft: light-dark(#676767, #a2a8a8);    /* Secondary text */
+  --line: light-dark(#dddddd, #353b3c);    /* Table lines */
+  --accent: light-dark(#2f9a94, #58c4bd);
+  --logo-ink: light-dark(#263532, #e5efed);
+}
+
+* { box-sizing: border-box; min-width: 0; }
+
+body {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 48px 16px 32px;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 17px/1.75 Lato, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--ink); text-decoration: underline dotted; text-underline-offset: 4px; }
+a:hover { text-decoration-style: solid; text-decoration-color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+strong, th { color: var(--ink); font-weight: 700; }
+
+/* Banner */
+header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  padding: 32px 24px 36px;
+  margin-bottom: 18px;
+  border: 1px solid light-dark(#e4ece7, #303a35);
+  border-radius: 4px;
+  background-color: light-dark(#f8fbf9, #161a1b);
+}
+/* A real image layer fills the title banner; foreground content sits above it. */
+header .header-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: .72;
+  mix-blend-mode: multiply;
+}
+header .home, header .header-copy { position: relative; z-index: 1; }
+header p, header h1 { margin: 0; color: var(--ink); line-height: 1.4; }
+header h1 { font-weight: 400; text-align: inherit; }
+header .home { flex: none; line-height: 0; }
+header .logo { width: 132px; height: 132px; }
+header .bolt-frame { fill: var(--logo-ink); }
+header .bolt-core { fill: var(--accent); }
+header .name { font-size: 34px; line-height: 1.2; margin: 2px 0 6px; }
+header .name a { text-decoration: none; }
+header .subtitle { font-size: 19px; text-wrap: balance; }
+header .when { color: var(--text); margin-top: 8px; }
+
+@media (prefers-color-scheme: dark) {
+  header .header-background { filter: grayscale(1) invert(1); mix-blend-mode: screen; opacity: .5; }
+}
+
+/* Menu bar */
+nav { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 32px; padding: 10px 0; border-block: 2px solid var(--ink); }
+nav a { line-height: 40px; text-decoration: none; }
+nav a:hover, nav a[aria-current] { text-decoration: underline 2px var(--accent); text-underline-offset: 7px; }
+
+/* Page text */
+main { max-width: 680px; margin: auto; padding-block: 20px 32px; }
+h1, h2 { color: var(--ink); font-weight: 400; line-height: 1.3; text-align: center; }
+h1 { font-size: 28px; margin: 28px 0 20px; }
+h2 { font-size: 22px; margin: 44px 0 16px; scroll-margin-top: 24px; }
+.dates-subtitle { color: var(--soft); font-size: 17px; text-align: left; margin: 28px 0 10px; }
+p, ul, ol { margin: 0 0 18px; }
+ul, ol { padding-left: 1.4em; }
+li { margin-bottom: 6px; }
+main a { overflow-wrap: anywhere; }
+.cite { white-space: nowrap; }
+
+/* Tables */
+table { width: 100%; margin-bottom: 24px; border-collapse: collapse; }
+th, td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th:first-child, td:first-child { padding-right: 28px; white-space: nowrap; }
+td:first-child { color: var(--ink); font-variant-numeric: tabular-nums; }
+.schedule td:first-child { width: 84px; }
+.schedule th, .schedule td { padding-inline: 12px; }
+.schedule .event-keynote { background: light-dark(#eef8f2, #213129); }
+.schedule .event-contributed { background: light-dark(#fff9e9, #332f21); }
+.schedule .event-poster { background: light-dark(#fcf0f2, #34272b); }
+.schedule .event-panel { background: light-dark(#eef5fc, #24303c); }
+.schedule .event-opening, .schedule .event-break { background: light-dark(#f5f4f7, #2b2a30); }
+summary { cursor: pointer; color: var(--soft); }
+
+/* Speakers and organisers */
+.people { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px 40px; text-align: center; }
+.people div { flex: 0 1 300px; }
+.people h2 { font-size: 19px; margin: 0; }
+.people p { margin: 4px 0 0; color: var(--soft); font-size: 16px; line-height: 1.5; text-wrap: balance; }
+.people img { width: 150px; height: 150px; margin-bottom: 12px; border-radius: 50%; object-fit: cover; }
+
+footer { padding-top: 14px; border-top: 2px solid var(--ink); color: var(--soft); font-size: 14px; text-align: center; }
+footer .credit { font-size: 13px; margin: 6px 0 0; text-wrap: balance; }
+footer .credit a { color: inherit; text-underline-offset: 3px; }
+
+/* Phones */
+@media (max-width: 600px) {
+  body { padding-top: 28px; }
+  header { min-height: 0; flex-direction: column; gap: 16px; padding: 24px 14px 32px; text-align: center; }
+  header .header-background { object-fit: cover; object-position: 85% center; }
+  header .logo { width: 92px; height: 92px; }
+  header .name { font-size: 28px; text-wrap: balance; }
+  nav { column-gap: 22px; }
+  .dates td:first-child { width: 42%; padding-right: 14px; white-space: normal; }
+}

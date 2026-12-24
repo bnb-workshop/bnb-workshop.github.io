@@ -1,0 +1,22 @@
+title: "BnB @ ICLR 2027"
+description: "ICLR 2027 workshop on structural priors for interpretability, alignment, and safety of frontier models."
+lang: en-GB
+
+url: "https://bnb-workshop.github.io"
+baseurl: ""
+
+permalink: pretty
+markdown: kramdown
+exclude:
+  - README.md
+  - assets/img/people/README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - bin
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

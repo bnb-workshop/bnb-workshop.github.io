@@ -1,0 +1,24 @@
+# The main facts about the workshop. Changing one here updates it on every page.
+
+name: "Built-in, Not Bolt-On"
+acronym: "BnB"
+subtitle: "Structural Priors for Interpretability, Alignment, and Safety of Frontier Models"
+when_and_where: "ICLR 2027 Workshop | April 29 or 30 (TBD) | San Francisco, USA"   # Line under the title
+
+# Leave a link empty ("") until it exists. The pages say "soon" until you fill it in.
+openreview_url: ""
+style_files_url: "/assets/downloads/bnb-2027-style-files.zip"
+accepted_papers_url: ""   # Filling this in also adds "Accepted Papers" to the menu
+
+contact:
+  name: "Mateo Espinosa Zarlenga"
+  website: "https://mateoespinosa.github.io/"
+  email: "mateo.espinosazarlenga@trinity.ox.ac.uk"
+
+dates:
+  submission: "February 3, 2027"          # Always shown with "11:59pm AoE"
+  notification: "February 26, 2027"
+  camera_ready: "Second week of March 2027"
+  camera_ready_note: "(exact day TBD)"    # Set to "" once the day is fixed
+  workshop: "April 29 or 30, 2027"
+  workshop_note: "(exact day TBD)"        # Set to "" once the day is fixed

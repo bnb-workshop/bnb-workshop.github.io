@@ -1,0 +1,19 @@
+{%- assign w = site.data.workshop -%}
+<header>
+<img class="header-background" src="{{ '/assets/img/banner-san-francisco-fog.png' | relative_url }}" width="2172" height="724" alt="" aria-hidden="true">
+<a class="home" href="{{ '/' | relative_url }}" aria-label="{{ w.acronym }} home page">{% include logo.svg %}</a>
+<div class="header-copy">
+{% if page.url == "/" %}<h1 class="name"><a href="{{ '/' | relative_url }}">{{ w.name }} ({{ w.acronym }})</a></h1>{% else %}<p class="name"><a href="{{ '/' | relative_url }}">{{ w.name }} ({{ w.acronym }})</a></p>{% endif %}
+<p class="subtitle">{{ w.subtitle }}</p>
+<p class="when">{{ w.when_and_where }}</p>
+</div>
+</header>
+<nav aria-label="Main">
+{%- for item in site.data.menu %}
+{%- assign item_path = item.url | split: '#' | first %}
+<a href="{{ item.url | relative_url }}"{% if item_path == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+{%- endfor %}
+{%- if w.accepted_papers_url != "" %}
+<a href="{{ w.accepted_papers_url }}">Accepted Papers</a>
+{%- endif %}
+</nav>

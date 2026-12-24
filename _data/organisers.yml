@@ -1,0 +1,31 @@
+# Photos work as in speakers.yml.
+
+- name: "Aya Abdelsalam Ismail"
+  website: "https://ayaismail.com/"
+  photo: aya-abdelsalam-ismail.png
+  bio: "Co-Founder and Chief Science Officer, Guide Labs"
+
+- name: "Pietro Barbiero"
+  website: "https://www.pietrobarbiero.eu"
+  photo: pietro-barbiero.jpg
+  bio: "Postdoctoral Fellow, IBM Research"
+
+- name: "Mateo Espinosa Zarlenga"
+  website: "https://mateoespinosa.github.io/"
+  photo: mateo-espinosa-zarlenga.jpeg
+  bio: "Research Fellow, Trinity College, University of Oxford"
+
+- name: "Mateja Jamnik"
+  website: "https://www.cl.cam.ac.uk/~mj201/"
+  photo: mateja-jamnik.png
+  bio: "Professor, University of Cambridge"
+
+- name: "Sonali Parbhoo"
+  website: "https://ai4ai-lab.github.io/"
+  photo: sonali-parbhoo.jpg
+  bio: "Assistant Professor, Imperial College London"
+
+- name: "Mengmi Zhang"
+  website: "https://dr.ntu.edu.sg/entities/person/Zhang-Mengmi"
+  photo: mengmi-zhang.jpg
+  bio: "Assistant Professor, Nanyang Technological University, Singapore"

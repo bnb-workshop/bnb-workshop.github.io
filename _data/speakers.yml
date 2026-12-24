@@ -1,0 +1,28 @@
+# Photos are stored in assets/img/people/ and come from the public profile sites below.
+# Optional photo_position adjusts the crop for portraits that are not centred.
+
+- name: "Julius Adebayo"
+  website: "https://juliusadebayo.com/"
+  photo: julius-adebayo.jpg
+  bio: "Co-founder and CEO, Guide Labs"
+
+- name: "Zeynep Akata"
+  website: "https://www.eml-munich.de/people/zeynep-akata"
+  photo: zeynep-akata.jpg
+  bio: "Professor, Technical University of Munich"
+
+- name: "Elias Bareinboim"
+  website: "https://causalai.net/"
+  photo: elias-bareinboim.jpg
+  bio: "Professor, Columbia University"
+
+- name: "Stella Biderman"
+  website: "https://stellabiderman.ai/"
+  photo: stella-biderman.jpg
+  photo_position: "95% center"
+  bio: "Executive Director, EleutherAI"
+
+- name: "Alice Oh"
+  website: "https://aliceoh9.github.io/"
+  photo: alice-oh.jpg
+  bio: "Professor, KAIST"

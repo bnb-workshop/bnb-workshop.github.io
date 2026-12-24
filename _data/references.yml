@@ -1,0 +1,28 @@
+# Papers cited in the text. To cite one in any page, write:
+#   {% include cite.html refs="rudin2019 koh2020" %}
+# The number shown is the paper's position in this file. "label" appears on hover.
+
+- { key: bengio2026, label: "Bengio et al. International AI Safety Report 2026", url: "https://arxiv.org/abs/2602.21012" }
+- { key: ziosi2026, label: "Ziosi et al. Open Problems in Frontier AI Risk Management. 2026", url: "https://arxiv.org/abs/2604.25982" }
+- { key: bengio2025, label: "Bengio et al. The Singapore Consensus on Global AI Safety Research Priorities. 2025", url: "https://arxiv.org/abs/2506.20702" }
+- { key: aisi2024, label: "UK AI Security Institute. Research Agenda", url: "https://www.aisi.gov.uk/research-agenda" }
+- { key: greenblatt2026, label: "Greenblatt, Wijk, and Cotra. Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident. 2026", url: "https://metr.org/hugging-face-incident-report-aug-2026.pdf" }
+- { key: bogdan2026, label: "Bogdan et al. An alignment assessment of recent cybersecurity incidents. Anthropic, 2026", url: "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents" }
+- { key: australia2026, label: "Australian Government. Strengthening Australia against AI-driven cyber incidents. 2026", url: "https://www.pm.gov.au/media/strengthening-australia-against-ai-driven-cyber-incidents" }
+- { key: natmachintell2026, label: "Agentic AI and cybersecurity, the story so far. Nature Machine Intelligence, 2026", url: "https://www.nature.com/articles/s42256-026-01301-0" }
+- { key: openai2026, label: "OpenAI. GPT-6 Astra System Card. 2026", url: "https://deploymentsafety.openai.com/gpt-6-astra" }
+- { key: hao2024, label: "Hao et al. Training Large Language Models to Reason in a Continuous Latent Space. 2024", url: "https://arxiv.org/abs/2412.06769" }
+- { key: chen2025, label: "Chen et al. Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning. 2025", url: "https://arxiv.org/abs/2505.16782" }
+- { key: xu2025, label: "Xu et al. SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs. ACL 2025", url: "https://aclanthology.org/2025.acl-long.1137/" }
+- { key: zelikman2022, label: "Zelikman et al. STaR: Bootstrapping Reasoning With Reasoning. NeurIPS 2022", url: "https://arxiv.org/abs/2203.14465" }
+- { key: openai2024, label: "OpenAI. Learning to reason with LLMs. 2024", url: "https://openai.com/index/learning-to-reason-with-llms/" }
+- { key: lightman2024, label: "Lightman et al. Let’s Verify Step by Step. ICLR 2024", url: "https://arxiv.org/abs/2305.20050" }
+- { key: alvarezmelis2018, label: "Alvarez-Melis and Jaakkola. Towards Robust Interpretability with Self-Explaining Neural Networks. NeurIPS 2018", url: "https://arxiv.org/abs/1806.07538" }
+- { key: rudin2019, label: "Rudin. Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead. 2019", url: "https://arxiv.org/abs/1811.10154" }
+- { key: koh2020, label: "Koh et al. Concept Bottleneck Models. ICML 2020", url: "https://arxiv.org/abs/2007.04612" }
+- { key: espinosa2022, label: "Espinosa Zarlenga et al. Concept Embedding Models: Beyond the Accuracy-Explainability Trade-Off. NeurIPS 2022", url: "https://arxiv.org/abs/2209.09056" }
+- { key: guidelabs2026, label: "GuideLabs et al. Scaling Inherently Interpretable Language Models. 2026", url: "https://arxiv.org/abs/2608.07594" }
+- { key: alshiekh2018, label: "Alshiekh et al. Safe Reinforcement Learning via Shielding. AAAI 2018", url: "https://arxiv.org/abs/1708.08611" }
+- { key: cheng2019, label: "Cheng et al. End-to-End Safe Reinforcement Learning through Barrier Functions for Safety-Critical Continuous Control Tasks. AAAI 2019", url: "https://arxiv.org/abs/1903.08792" }
+- { key: scholak2021, label: "Scholak, Schucher, and Bahdanau. PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models. EMNLP 2021", url: "https://arxiv.org/abs/2109.05093" }
+- { key: wilson2025, label: "Wilson. Deep Learning is Not So Mysterious or Different. 2025", url: "https://arxiv.org/abs/2503.02113" }

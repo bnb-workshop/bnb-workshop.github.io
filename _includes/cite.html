@@ -1,0 +1,15 @@
+{%- assign keys = include.refs | split: " " -%}
+<span class="cite">[
+{%- for key in keys -%}
+  {%- assign found = false -%}
+  {%- for ref in site.data.references -%}
+    {%- if ref.key == key -%}
+      {%- assign found = true -%}
+      <a href="{{ ref.url }}" title="{{ ref.label | escape }}">{{ forloop.index }}</a>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- unless found -%}<strong>unknown reference: {{ key }}</strong>{%- endunless -%}
+  {%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}
+]</span>
+{%- comment -%} Cites papers from _data/references.yml as direct links. {%- endcomment -%}

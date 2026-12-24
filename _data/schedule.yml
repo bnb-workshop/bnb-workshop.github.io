@@ -1,0 +1,23 @@
+# One entry per row. "type" sets the pastel background: opening, keynote,
+# contributed, poster, break, or panel. "speaker", "title" and "abstract" are optional.
+# For example:
+#   - time: "9:10"
+#     activity: "Keynote"
+#     type: keynote
+#     speaker: "Elias Bareinboim"
+#     title: "Title of the talk"
+#     abstract: "One paragraph, which readers can expand."
+
+- { time: "9:00", activity: "Opening Remarks", type: opening }
+- { time: "9:10", activity: "Keynote", speaker: "Elias Bareinboim", type: keynote }
+- { time: "9:45", activity: "Keynote", speaker: "Stella Biderman", type: keynote }
+- { time: "10:20", activity: "Contributed Talks (3)", type: contributed }
+- { time: "10:50", activity: "Poster Session + Coffee Break", type: poster }
+- { time: "12:00", activity: "Lunch Break", type: break }
+- { time: "13:00", activity: "Keynote", speaker: "Julius Adebayo", type: keynote }
+- { time: "13:35", activity: "Keynote", speaker: "Zeynep Akata", type: keynote }
+- { time: "14:10", activity: "Keynote", speaker: "Alice Oh", type: keynote }
+- { time: "14:45", activity: "Coffee Break", type: break }
+- { time: "15:00", activity: "Panel Discussion", speaker: "invited speakers", type: panel }
+- { time: "15:45", activity: "Contributed Talks (3)", type: contributed }
+- { time: "16:15", activity: "Poster Session + Coffee Break", type: poster }
