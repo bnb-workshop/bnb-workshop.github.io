@@ -5,6 +5,9 @@ acronym: "BnB"
 subtitle: "Structural Priors for Interpretability, Alignment, and Safety of Frontier Models"
 when_and_where: "ICLR 2027 Workshop | April 29 or 30 (TBD) | San Francisco, USA"   # Line under the title
 
+# Show citation links in the About-page introduction: true = on, false = off.
+show_intro_references: true
+
 # Leave a link empty ("") until it exists. The pages say "soon" until you fill it in.
 openreview_url: ""
 style_files_url: "/assets/downloads/bnb-2027-style-files.zip"

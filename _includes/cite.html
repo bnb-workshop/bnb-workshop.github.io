@@ -1,5 +1,6 @@
+{%- if page.url != "/" or site.data.workshop.show_intro_references == true -%}
 {%- assign keys = include.refs | split: " " -%}
-<span class="cite">[
+{{- " " -}}<span class="cite">[
 {%- for key in keys -%}
   {%- assign found = false -%}
   {%- for ref in site.data.references -%}
@@ -13,3 +14,4 @@
 {%- endfor -%}
 ]</span>
 {%- comment -%} Cites papers from _data/references.yml as direct links. {%- endcomment -%}
+{%- endif -%}
