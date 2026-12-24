@@ -2,7 +2,7 @@
 {%- for person in include.list %}
 <div>
 {%- if person.photo %}<img src="{{ '/assets/img/people/' | append: person.photo | relative_url }}" alt="" width="150" height="150" loading="lazy"{% if person.photo_position %} style="object-position: {{ person.photo_position | escape }}"{% endif %}>{% endif %}
-<h2><a href="{{ person.website }}">{{ person.name }}</a></h2>
+<h2><a href="{{ person.website }}" target="_blank" rel="noopener noreferrer" aria-label="{{ person.name | escape }} (opens in a new tab)">{{ person.name }}</a></h2>
 <p>{{ person.bio }}</p>
 </div>
 {%- endfor %}

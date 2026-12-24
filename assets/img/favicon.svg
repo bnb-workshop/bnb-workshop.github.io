@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132">
-<style>@media (prefers-color-scheme: dark) { .bolt-frame { fill: #e5efed; } .bolt-core { fill: #58c4bd; } }</style>
-<path class="bolt-frame" fill="#263532" fill-rule="evenodd" d="M20 6H112L126 20V112L112 126H20L6 112V20Z M42 24H90L100 30V40L90 48H84V100L74 110H58L48 100V48H42L32 40V30Z"/><path class="bolt-core" fill="#2f9a94" d="M46 16H86L94 28V36L86 44H78V96L72 102H60L54 96V90L72 82V76L54 84V74L72 66V60L54 68V44H46L38 36V28Z"/>
+<style>@media (prefers-color-scheme: dark) { .bolt-frame { fill: #e5efed; } .bolt-core { fill: #58c4bd; } .bolt-joint { fill: #94b4aa; } }</style>
+<path class="bolt-frame" fill="#263532" d="M15.438 84.338L15.438 36.808L66.000 7.617L72.600 11.427L72.600 23.692L58.600 31.775L58.600 43.656L42.949 52.692L42.949 79.308L47.549 81.964L40.060 86.288L26.060 78.205Z"/>
+<path class="bolt-core" fill="#2f9a94" d="M75.400 13.044L116.562 36.808L116.562 95.192L109.962 99.002L99.340 92.870L99.340 76.704L89.051 70.764L89.051 52.692L66.000 39.383L61.400 42.039L61.400 33.391L75.400 25.308Z"/>
+<path class="bolt-joint" fill="#789a91" d="M107.162 100.619L66.000 124.383L15.438 95.192L15.438 87.571L26.060 81.438L40.060 89.521L50.349 83.581L66.000 92.617L89.051 79.308L89.051 73.997L96.540 78.321L96.540 94.486Z"/>
 </svg>

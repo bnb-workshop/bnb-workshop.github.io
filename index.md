@@ -27,4 +27,4 @@ Together, these research directions aim to better understand whether structural 
 
 ## Contact
 
-For any questions, please [contact us here](mailto:{{ w.contact.email }}).
+For any questions, please contact us at [{{ w.contact.email }}](mailto:{{ w.contact.email }}).

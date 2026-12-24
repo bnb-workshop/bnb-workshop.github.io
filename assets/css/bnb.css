@@ -11,6 +11,7 @@
   --line: light-dark(#dddddd, #353b3c);    /* Table lines */
   --accent: light-dark(#2f9a94, #58c4bd);
   --logo-ink: light-dark(#263532, #e5efed);
+  --logo-joint: light-dark(#789a91, #94b4aa);
 }
 
 * { box-sizing: border-box; min-width: 0; }
@@ -65,6 +66,7 @@ header .home { flex: none; line-height: 0; }
 header .logo { width: 132px; height: 132px; }
 header .bolt-frame { fill: var(--logo-ink); }
 header .bolt-core { fill: var(--accent); }
+header .bolt-joint { fill: var(--logo-joint); }
 header .name { font-size: 34px; line-height: 1.2; margin: 2px 0 6px; }
 header .name a { text-decoration: none; }
 header .subtitle { font-size: 19px; text-wrap: balance; }
